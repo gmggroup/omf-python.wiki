@@ -1,3 +1,16 @@
+# User Feedback: OMF priorities
+Respondents were asked to rate potential capabilities and functions on a sliding scale. While those at the top of the list will become priorities, each capability below was rated as important by a large proportion of respondents.
+1. Supports Coordinate Reference Systems (CRS)
+2. Allows the data to be structured by type/metadata
+3. Maintains the attributes on graphical entities when moving data between programs
+4. Supports layers/groups
+5. Offers units of measurement support
+6. Maintains colour on graphical entities when moving between programs
+7. Provides a range of supported styles(e.g. line patterns, arrows, text, and other markup)
+8. Maintains other figure properties (e.g. line style, hatching) when moving between programs
+9. Improvement of texturized features (applying images to a surface or solid) support
+
+
 # GMG Group - OMF v2 Guidance
 
 ## Guidance
